@@ -23,7 +23,7 @@ a = slack.channels.history(channel="C2DFFQM3N", count=100)
 print(a)
 ```
 
-- *이슈사항*
+- **이슈사항**
     - parsing에서 여러 문제가 있을 것으로 판단됨.
         - 메시지가 입력 후, 수정된다면?
             - 주기적인 검사 후, 수정??
