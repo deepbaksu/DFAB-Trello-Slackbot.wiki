@@ -17,3 +17,32 @@ SlackBot이 Daily_Log 채널에서 상주하고 있다가, 메세지가 올라�
 ![사용자 시나리오](https://user-images.githubusercontent.com/13328380/46664034-bb556b00-cbfa-11e8-9fc5-e3370962a9a0.png)
 
 ## 3. 기술 스택
+
+- 언어
+    - Python 3.5
+    
+- 프레임워크
+    - Django (변동가능)
+
+- 개발방식
+    - Deeplearning4Baksu Team에서 repository를 fork떠서 PR하는 방식으로 진행합니다.
+    - PR은 Cross-Review를 진행하며, Review 완료 후 merge를 원칙으로 합니다.
+    - 브랜치 전략
+        - 브랜치 종류
+            - master / develop / feature
+        - 코드 컨벤션
+            - PEP8을 준수합니다.
+    - 일정관리
+        - github의 project와 wiki, issue 시스템을 적극 활용합니다.
+
+- 회의 
+    - 정기 회의는 격주(2주)간격으로 수요일에 행아웃으로 진행합니다.
+    - 회의시 확인해야할 사항은 
+        - 지난 sprint 확인
+        - 진행 코드 review 후, merge
+        - 다음 sprint 계획
+        - 기타 토의
+
+- 멤버
+    - 김선오 (ksno)
+    - 황동현 (martin)
